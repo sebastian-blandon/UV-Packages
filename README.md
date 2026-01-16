@@ -1,0 +1,1 @@
+Archivo toml con los paquetes que más uso de ds. También incluye configuraciones de usuario de Positron IDE.

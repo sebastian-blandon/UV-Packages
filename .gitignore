@@ -1,0 +1,8 @@
+# Ignorar todo
+*
+
+# Excepciones
+!.gitignore
+!pyproject.toml
+!README.md
+!user_settings.json
